@@ -25,9 +25,9 @@ El flujo empieza en **Inicio**. Desde ahí puedes aprender un procedimiento, abr
 | Módulo | Qué hace |
 | :--- | :--- |
 | **Inicio** | Muestra el saludo con tu nombre, la fecha y la hora del dispositivo, y una tarjeta de clima con ciudad, condiciones, temperatura y humedad. Diez accesos directos en dos columnas. |
-| **Wiki** | Guía ilustrada de Xactimate, códigos y actividades, correo a Monitoring y hoja de trabajo. Incluye ejemplos y capturas en orden, desde crear el proyecto hasta revisar el envío. |
+| **Wiki** | Guía ilustrada de Xactimate, códigos y actividades, correo al Departamento Técnico y hoja de trabajo. Incluye ejemplos y capturas en orden, desde crear el proyecto hasta revisar el envío. |
 | **Xactimate** | Abre las opciones oficiales de acceso a Xactimate. El Hub también genera nombres para copiar, como `MTK_NOMBRECLIENTE` y `MTW_NOMBRECLIENTE`; no crea ni carga proyectos dentro de Xactimate. |
-| **Correo** | Genera la ficha de Monitoring con actividad, caso, técnico, fechas, código y notas. Prepara un borrador para revisar, adjuntar la captura de **Local** y enviar desde tu correo. |
+| **Correo** | Genera la ficha del Departamento Técnico (dptotecnico.lrs@gmail.com) con actividad, caso, técnico, fechas, código y notas. Prepara un borrador para revisar, adjuntar la captura de **Local** y enviar desde tu correo. |
 | **Jotform** | Abre la hoja de trabajo oficial para registrar cuadrilla, zonas, equipos, materiales y plan de trabajo. Se completa por separado del correo. |
 | **Pagos / Calculadora** | Consulta las tarifas por actividad, caso, rol y tipo de pago. Permite armar una selección con varios trabajos, completar datos y estimar cuánto corresponde antes de llevarlos a Factura. |
 | **Factura** | Empieza con lo confirmado en Calculadora o agrega conceptos directamente desde el tabulador o de forma manual. Permite validar, previsualizar y generar el PDF, además de consultar facturas guardadas en el dispositivo. |
@@ -44,7 +44,7 @@ En móvil, la barra inferior se oculta en Inicio. En los demás módulos da acce
 1. Crea **un proyecto por caso**, no por cliente. Si una persona tiene un caso de Kitchen y otro de Wind Damage, crea dos proyectos y prepara **un correo por caso**.
 2. Organiza las fotos por área en Xactimate. Guarda el proyecto, captura el nombre exacto que aparece en **Local** (incluido cualquier sufijo) y verifica la carga a la nube desde Xactimate.
 3. En **Correo**, completa la ficha. Para lona, elige **TARP** como actividad y **DETACH**, **RESET**, **ADJUSTMENT**, **REMOVE** o **REPLACEMENT** como caso. El tipo de daño y el alcance con o sin equipos se indican por separado. Usa **NOTAS** para señalar qué falta completar en el Pickup.
-4. Revisa el borrador, adjunta la captura y envíalo desde tu correo **dentro de las 24 horas siguientes a la finalización del trabajo**. Completa también la hoja de trabajo en Jotform.
+4. Revisa el borrador, adjunta la captura y envíalo desde tu correo **dentro de las 24 horas siguientes al último día de trabajo**. Completa también la hoja de trabajo en Jotform.
 
 ### 2. Registrar una vez y reutilizar los datos
 
