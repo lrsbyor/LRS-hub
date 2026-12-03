@@ -158,3 +158,7 @@ Interfaz móvil compacta con jerarquía visual y objetivos táctiles accesibles.
 ### V28 · Workspace compacto
 
 Jerarquía de pantallas con títulos compactos, introducciones desplegables y acceso directo al contenido operativo. Academy prioriza el progreso y los capítulos, con aprendizaje contextual. Home, Pagos, Factura, Calendario y Ajustes utilizan controles compactos y paneles de acciones sin encabezados redundantes.
+
+### V29 · Búsqueda y guía local Mandy
+
+Búsqueda global instantánea y conversación de consulta sin IA ni llamadas a servidores. Indexa automáticamente el contenido instructivo de cada versión del Hub en español e inglés, con coincidencias de palabras, prefijos y sinónimos. Devuelve extractos de las fuentes publicadas y enlaza a la sección correspondiente. No indexa datos personales, facturas, mensajes ni formularios del usuario. Las consultas son temporales y se procesan en el navegador. Acceso desde Inicio, barra superior y Ctrl/⌘ + K.
