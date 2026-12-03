@@ -150,3 +150,7 @@ El sistema visual mantiene la identidad de Loss Reckon Services, con una estéti
 <a href="https://www.optimusreframe.com/"><strong>POWERED BY OPTIMUS REFRAME</strong></a>
 
 </div>
+
+### Actualización V27 · Academy de campo
+
+Interfaz móvil compacta con jerarquía visual y objetivos táctiles accesibles. Las 11 fichas de equipos permiten abrir detalles bilingües de función, uso y aplicación, con referencias técnicas de fabricante y seguridad; los modelos específicos se validan contra la placa y el manual de cada equipo.
