@@ -154,3 +154,7 @@ El sistema visual mantiene la identidad de Loss Reckon Services, con una estéti
 ### Actualización V27 · Academy de campo
 
 Interfaz móvil compacta con jerarquía visual y objetivos táctiles accesibles. Las 11 fichas de equipos permiten abrir detalles bilingües de función, uso y aplicación, con referencias técnicas de fabricante y seguridad; los modelos específicos se validan contra la placa y el manual de cada equipo.
+
+### V28 · Workspace compacto
+
+Jerarquía de pantallas con títulos compactos, introducciones desplegables y acceso directo al contenido operativo. Academy prioriza el progreso y los capítulos, con aprendizaje contextual. Home, Pagos, Factura, Calendario y Ajustes utilizan controles compactos y paneles de acciones sin encabezados redundantes.
