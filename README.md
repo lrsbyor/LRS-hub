@@ -166,3 +166,7 @@ Búsqueda global instantánea y conversación de consulta sin IA ni llamadas a s
 ### V30 · Mandy
 
 Acceso flotante con avatar ejecutivo y presentación institucional bilingüe. Mandy orienta sobre el Hub y su contenido; las consultas avanzadas, externas o sobre casos particulares se dirigen al canal oficial del Departamento Técnico.
+
+### V31 · Experiencia Mandy
+
+Panel de consulta adaptado al viewport móvil y teclado, resultados de altura estable, navegación y envío sin saltos de foco; respuestas con orientación contextual, sugerencias y mensajes ocasionales limitados a tres por 30 minutos.
