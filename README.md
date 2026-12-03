@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="./icon-192.png" alt="Emblema de Loss Reckon Services" width="86" height="86">
+<img src="./icon-192.png" alt="Loss Reckon Services" width="90" height="90">
 
 # LRS Tech Hub
 
-**Centro de operaciones de campo del Departamento Técnico de Loss Reckon Services**
+**Field Operations & Training · Loss Reckon Services**
 
-[**Abrir LRS Tech Hub**](https://lrsbyor.github.io/LRS-hub/) · **PWA** · **ES / EN** · **Claro / Oscuro** · **Local-first**
+El entorno digital del Departamento Técnico para aprender, documentar, reportar, organizar y facturar actividades de campo.
+
+[**Abrir LRS Tech Hub**](https://lrsbyor.github.io/LRS-hub/) · **PWA** · **ES / EN** · **Light / Dark / System** · **Local-first**
 
 [**POWERED BY OPTIMUS REFRAME**](https://www.optimusreframe.com/)
 
@@ -14,84 +16,130 @@
 
 ---
 
-## Qué es
+## Descripción
 
-**LRS Tech Hub** reúne en un solo lugar la guía de campo, las herramientas de reporte, el registro de trabajos y la preparación de facturas del equipo técnico de LRS. Está pensado para técnicos principales (**TP**) y auxiliares (**TA**) que usan su propio teléfono o computadora.
+**LRS Tech Hub** es una aplicación web progresiva (PWA) diseñada para el Departamento Técnico de Loss Reckon Services. Integra la capacitación operativa de técnicos principales (TP) y auxiliares (TA), los procedimientos de documentación y reporte, accesos a las herramientas oficiales de trabajo de campo, el registro personal de actividades, el tabulador de tarifas, la calculadora de trabajos y la generación de facturas.
 
-El flujo empieza en **Inicio**. Desde ahí puedes aprender un procedimiento, abrir una herramienta de campo, preparar un reporte, registrar el trabajo o armar una factura. No tienes que empezar siempre por el mismo módulo ni volver a escribir los datos de un trabajo que ya registraste en el Hub.
+El Hub sigue un enfoque **local-first**: el perfil, los registros personales, borradores, facturas, preferencias y progreso de aprendizaje permanecen en el dispositivo del técnico. Las conexiones con recursos externos permiten consultar información actualizada o abrir herramientas oficiales cuando se dispone de acceso y conexión. El Hub no expone una base de datos compartida de facturas o clientes.
 
-## Módulos
+## 1. Experiencia de usuario
 
-| Módulo | Qué hace |
+| Área | Experiencia |
 | :--- | :--- |
-| **Inicio** | Muestra el saludo con tu nombre, la fecha y la hora del dispositivo, y una tarjeta de clima con ciudad, condiciones, temperatura y humedad. Diez accesos directos en dos columnas. |
-| **Wiki** | Guía ilustrada de Xactimate, códigos y actividades, correo al Departamento Técnico y hoja de trabajo. Incluye ejemplos y capturas en orden, desde crear el proyecto hasta revisar el envío. |
-| **Xactimate** | Abre las opciones oficiales de acceso a Xactimate. El Hub también genera nombres para copiar, como `MTK_NOMBRECLIENTE` y `MTW_NOMBRECLIENTE`; no crea ni carga proyectos dentro de Xactimate. |
-| **Correo** | Genera la ficha del Departamento Técnico (dptotecnico.lrs@gmail.com) con actividad, caso, técnico, fechas, código y notas. Prepara un borrador para revisar, adjuntar la captura de **Local** y enviar desde tu correo. |
-| **Jotform** | Abre la hoja de trabajo oficial para registrar cuadrilla, zonas, equipos, materiales y plan de trabajo. Se completa por separado del correo. |
-| **Pagos / Calculadora** | Consulta las tarifas por actividad, caso, rol y tipo de pago. Permite armar una selección con varios trabajos, completar datos y estimar cuánto corresponde antes de llevarlos a Factura. |
-| **Factura** | Empieza con lo confirmado en Calculadora o agrega conceptos directamente desde el tabulador o de forma manual. Permite validar, previsualizar y generar el PDF, además de consultar facturas guardadas en el dispositivo. |
-| **Calendario** | Calendario interno para trabajos registrados desde Correo o Factura. Vistas de día, semana, mes y año, filtros y ficha de cada trabajo. No sincroniza con Apple Calendar ni Google Calendar. |
-| **Insta360 / Matterport** | Accesos oficiales a las herramientas de captura. El destino depende del dispositivo: web o tienda de aplicaciones. El Hub no controla las cámaras ni inicia una captura. |
-| **Ajustes** | Perfil local (nombre, apellido, teléfono, correo y nombre opcional del dispositivo), idioma, apariencia, duración del periodo de factura, personalización y copias de seguridad. |
+| Inicio | Dashboard con saludo, fecha y hora, clima local, estado de conexión a tarifas y 12 accesos directos. |
+| Desktop / tablet | Vista dividida inspirada en aplicaciones nativas: barra superior, sidebar por módulos, panel de contenido adaptativo y cuadrículas que aprovechan el ancho. |
+| Móvil | Navegación inferior compacta, menú deslizante con desplazamiento táctil, controles accesibles y respeto de áreas seguras. |
+| Sidebar | Categorías organizadas por módulo; una categoría a la vez se despliega y el módulo activo se destaca. Idioma, tema e instalación permanecen visibles en el footer. |
+| Identidad | Fondos LRS en ambos temas, logo vigente del Departamento Técnico, logos de aplicativos monocromáticos y estilo visual definido en [DESIGN.md](./DESIGN.md). |
 
-En móvil, la barra inferior se oculta en Inicio. En los demás módulos da acceso a **Inicio, Wiki, Correo, Factura y Calendario**, además del menú lateral. En escritorio se usa una barra lateral organizada por secciones.
+El tema inicial sigue el sistema. La apariencia y el idioma pueden cambiarse manualmente. En dispositivos compatibles, el Hub puede instalarse como PWA.
 
-## Cómo funciona el flujo de trabajo
+## 2. Academy · Field Operations & Training
 
-### 1. Documentar y reportar
+Academy es el centro de capacitación. Ofrece un recorrido de 13 capítulos en español e inglés, con preguntas interactivas, progreso automático al responder correctamente, búsqueda de capítulos y ejemplos de trabajo. El progreso solo se conserva localmente; no constituye una certificación profesional.
 
-1. Crea **un proyecto por caso**, no por cliente. Si una persona tiene un caso de Kitchen y otro de Wind Damage, crea dos proyectos y prepara **un correo por caso**.
-2. Organiza las fotos por área en Xactimate. Guarda el proyecto, captura el nombre exacto que aparece en **Local** (incluido cualquier sufijo) y verifica la carga a la nube desde Xactimate.
-3. En **Correo**, completa la ficha. Para lona, elige **TARP** como actividad y **DETACH**, **RESET**, **ADJUSTMENT**, **REMOVE** o **REPLACEMENT** como caso. El tipo de daño y el alcance con o sin equipos se indican por separado. Usa **NOTAS** para señalar qué falta completar en el Pickup.
-4. Revisa el borrador, adjunta la captura y envíalo desde tu correo **dentro de las 24 horas siguientes al último día de trabajo**. Completa también la hoja de trabajo en Jotform.
-
-### 2. Registrar una vez y reutilizar los datos
-
-Al generar la ficha, **Tu nombre** permite asociar el trabajo contigo según la cuadrilla seleccionada. Si apareces en más de un rol, el Hub pide confirmación. Con **Agregar a Calendario y Factura** puedes reutilizar cliente, actividad, caso, fecha y rol. Esta acción **no envía el correo ni confirma un pago**.
-
-Calendario y Factura comparten el mismo registro local. Un duplicado exacto no se agrega otra vez; si dos registros se parecen pero difieren en una fecha u otro dato, el Hub pide confirmar si se trata de un trabajo distinto o de una actualización.
-
-### 3. Calcular y emitir
-
-- **Pagos estima; Factura documenta.** El tabulador es una referencia. No calcula pagos aprobados ni reemplaza la revisión del Departamento Técnico.
-- Los **Pickups** aparecen como trabajos independientes y usan su tarifa fija del tabulador cuando existe. El sistema no inventa un monto si falta la tarifa.
-- Los trabajos **FIRE** admiten fecha de inicio y fin, extras por cantidad de zonas **DEMO+CLEAN** y **SOLO CLEAN**, y horas de viaje cuando corresponden. Las jornadas por hora no descuentan descansos pagados; los viajes pueden tener otra tarifa.
-- Factura permite documentar un día o un periodo. El correlativo automático empieza en **0001** y admite numeración manual. La vista previa no consume un número.
-- El PDF es **Carta vertical**, de fondo blanco, con **inglés** como idioma predeterminado y salida opcional en español. Omite los campos opcionales vacíos y no impone el logo de LRS. El técnico puede usar su propia marca. El Hub no envía el PDF ni ejecuta pagos.
-
-## Arquitectura y conectividad
-
-| Capa | Comportamiento |
+| Capítulo | Contenido |
 | :--- | :--- |
-| **Aplicación web** | HTML, CSS y JavaScript del lado del cliente. Las vistas comparten estado sin depender de un servidor propio para guardar borradores, trabajos o facturas. |
-| **Navegación** | Rutas con hash, por ejemplo `#home`, `#inicio` (Wiki), `#correo-ficha`, `#pagos`, `#factura`, `#calendario` y `#ajustes`. |
-| **PWA** | Un manifiesto define los iconos, el alcance y la ventana independiente. En HTTPS, el service worker guarda los archivos base para volver a abrir el Hub sin conexión después de una primera carga exitosa. |
-| **Almacenamiento local** | Las facturas, trabajos, perfil e historial se guardan en IndexedDB, con respaldo en localStorage si IndexedDB no está disponible. El PDF se genera en el dispositivo. No hay una base de datos compartida entre técnicos. |
-| **Tarifas y técnicos** | El Hub consulta los orígenes que alimentan [Dashboard LRS](https://lrsbyor.github.io/Dashboard-LRS/). Consulta tarifas y la lista de nombres que usa el selector, sin enviarle datos de tus trabajos o facturas. Si falla la conexión, mantiene la última copia válida disponible; el indicador de conexión muestra cuándo se actualizó. |
-| **Clima** | Inicio pide permiso del navegador para usar ubicación aproximada. La búsqueda manual de ciudades de EE. UU. funciona en el dispositivo con el [Gazetteer del Censo de EE. UU.](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2026.html). Solo se consulta una coordenada aproximada o el centro de la ciudad elegida con el [Servicio Meteorológico Nacional de EE. UU.](https://www.weather.gov/documentation/services-web-api). No se guarda la coordenada GPS original ni se comparte el perfil con el proveedor. |
-| **Servicios externos** | Xactimate, Jotform, correo, Insta360 y Matterport operan fuera del Hub. Están sujetos a sus propios permisos, conexión y disponibilidad. |
+| 01 | Bienvenida y propósito del Departamento Técnico |
+| 02 | Roles, responsabilidades y seguridad: TP y TA |
+| 03 | Aplicativos oficiales y cuándo utilizarlos |
+| 04 | Equipos y herramientas: catálogo ilustrado de 11 tipos con 18 fotografías; módulo de herramientas en desarrollo |
+| 05 | Preparación antes de salir al campo |
+| 06 | Google Chat, horarios, traslados, novedades y cierre |
+| 07 | Documentación fotográfica y captura 360° |
+| 08 | Actividades, casos y códigos de Xactimate |
+| 09 | Xactimate: expedientes, álbumes, captura Local y nube |
+| 10 | Reporte por correo al Departamento Técnico |
+| 11 | Jotform: hoja de trabajo y confirmación |
+| 12 | Cierre operativo y documental; checklist por caso |
+| 13 | Biblioteca, manual operativo descargable, práctica y glosario de 100 términos técnicos |
 
-### Privacidad y copias de seguridad
+El catálogo de equipos diferencia filtración y calidad del aire, control de humedad/secado y circulación de aire. Las ilustraciones identifican las variantes entregadas por LRS; los usos se explican de manera educativa y deben validarse contra el modelo, instrucciones del fabricante, alcance y supervisión. El módulo no sustituye capacitación técnica profesional.
 
-- **Local no significa sincronizado.** El almacenamiento depende del dispositivo, del navegador y de la dirección de la aplicación. No des por hecho que Safari y la PWA instalada comparten el mismo historial, aunque estén en el mismo iPhone.
-- Desde **Ajustes**, puedes exportar un archivo **JSON** e importarlo en el dispositivo de destino. El Hub puede crear puntos de restauración al volver a usarlo después de cinco días; **no descarga respaldos mientras está cerrado**.
-- Restaurar un archivo reemplaza los datos locales que abarca la copia. Exporta primero el estado actual si necesitas conservarlo. Los respaldos pueden contener datos de trabajo y deben mantenerse en un lugar privado.
-- Sin conexión puedes trabajar con lo que ya está guardado. El clima en vivo, la actualización de tarifas y el envío de reportes requieren conexión.
+La biblioteca integra el **Manual Operativo de Documentación y Reportes** en español y permite visualizarlo o descargarlo incluso desde el archivo HTML local. Las fotografías, logos y fondos se integran en la aplicación; no dependen de una CDN en tiempo de ejecución.
 
-## Evolución del producto
+### Responsabilidades y flujo de trabajo
 
-Estos son los hitos funcionales del Hub, no números de versión de GitHub ni etiquetas de publicación.
+```
+Google Calendar → Preparación de la actividad → Google Chat
+       ↓
+Evidencia inicial y 360° → Trabajo y seguimiento → Cierre operativo
+       ↓
+Xactimate Local + nube → Correo con ficha y captura → Jotform
+       ↓
+Revisión del Departamento Técnico
+```
 
-| Etapa | Qué se incorporó |
+- El TA mantiene actualizado Google Chat inicialmente, fotografía y documenta tareas delegadas, prepara herramientas y materiales, y apoya la instalación de equipos.
+- El TP dirige el trabajo, atiende al cliente, toma decisiones dentro de su autoridad, verifica evidencias y es responsable de la entrega documental completa.
+- Un Space de Google Chat corresponde al cliente; actividades y casos se reportan por separado.
+- Se registran las horas reales y se distinguen los traslados, la llegada, el inicio, la finalización y las incidencias.
+- Un cliente con varios casos necesita proyectos Xactimate, reportes y hojas de trabajo diferenciados cuando correspondan.
+- El plazo del reporte formal es de **24 horas desde el fin del último día de trabajo**.
+
+La asistente **Mandy**, AI Assistant del Departamento Técnico, apoya los flujos organizativos administrados por LRS. Las automatizaciones de recepción, coordinación y control de calidad se ejecutan fuera del Hub: el sitio no incorpora un agente conversacional ni envía reportes automáticamente.
+
+## 3. Operaciones y reportes
+
+| Herramienta | Función |
 | :--- | :--- |
-| **Guía técnica** | Flujo ilustrado para crear proyectos en Xactimate, tomar la captura, enviar el reporte y completar la hoja de trabajo. |
-| **Guía interactiva** | Generadores de nombres y fichas, navegación móvil, modo claro/oscuro e interfaz bilingüe. |
-| **Operaciones y facturación** | Tabulador, calculadora, PDF local, historial, respaldos y Calendario interno conectado a Correo y Factura. |
-| **Mejoras de campo** | Selectores de actividad, caso y rol separados; TARP agrupado por operación en Correo; mejoras de contraste y mensajes que indican qué impide avanzar. |
-| **Inicio operativo** | Inicio de diez accesos, fecha y hora, clima, saludo según perfil, módulos en pantallas propias y emblema vigente de LRS en el control de scroll. |
+| Google Calendar | Consultar las asignaciones oficiales, instrucciones, horarios y equipo. |
+| Google Chat | Abrir los Spaces de clientes para comunicación operativa del personal. |
+| Insta360 / Matterport | Acceder a las herramientas de fotografía panorámica y captura 360°. |
+| Xactimate | Acceso a la aplicación oficial y tutorial de creación, clasificación y entrega de expedientes. |
+| Correo | Generador interactivo de ficha con actividad, caso, cliente, fecha inicial/final, TP, TA, nombre de Xactimate y notas. |
+| Jotform | Acceso a la hoja de trabajo oficial del Departamento Técnico. |
 
-**Nota operativa:** las estimaciones del Hub no son una aprobación de nómina, una constancia de recepción del correo ni una confirmación de pago. Verifica siempre los datos, los adjuntos y las tarifas aplicables antes de enviar.
+El generador de códigos distingue el nombre de la actividad del nombre del proyecto en Xactimate y conserva el nombre exacto de Local cuando ya existe. Incluye los códigos de mitigación, remediación, pickups y TARP establecidos en la guía. En trabajo de techo, se diferencia alcance solo TARP de trabajo con equipos.
+
+El correo oficial es **dptotecnico.lrs@gmail.com**. El Hub prepara la ficha y abre el borrador en la aplicación de correo elegida; el técnico debe verificar, adjuntar la captura Local y enviar. La opción de borrador EML puede incorporar una imagen seleccionada, si el cliente de correo admite ese formato. No se envían emails sin intervención del técnico.
+
+## 4. Pagos, cálculo y facturación
+
+- **Tabulador de tarifas:** consulta por Activity, Case, Technician / Role y Pay Type. Lee las fuentes de Dashboard LRS, con última copia válida cuando la conexión no está disponible.
+- **Selection / Calculadora:** permite agregar actividades, seleccionar roles y etapas de pago, completar cliente/fecha de forma inline y calcular una estimación de trabajo. Los pickups se distinguen como actividades independientes.
+- **FIRE:** admite fechas de inicio y fin, extras por zonas DEMO+CLEAN / SOLO CLEAN y viajes cuando corresponda.
+- **Horas:** registra jornadas y viajes con las tarifas que apliquen; no descuenta descansos pagados.
+- **Invoice:** permite crear trabajos desde selección/correo o directamente, agregar conceptos manuales, extras y horas, validar los datos, previsualizar y generar PDF Carta vertical. Inglés predeterminado, español opcional.
+- **Historial:** numeración automática desde 0001, alternativa manual, datos de empresa y personalización. Un borrador o vista previa no consume número.
+- **Mi Calendario:** calendario personal local con vistas de día, semana, mes y año. Comparte registros con Factura y Correo, sin sincronizarse con Apple Calendar ni Google Calendar.
+
+La estimación o factura creada en el Hub no equivale a una aprobación del Departamento Técnico, liquidación de nómina ni confirmación de pago.
+
+## 5. Datos y persistencia
+
+| Capa | Responsabilidad |
+| :--- | :--- |
+| HTML / CSS / JS | Interfaz, navegación, aprendizaje, validación, cálculo, generación de fichas y PDF del lado del cliente. |
+| IndexedDB / localStorage | Datos personales, trabajos, borradores, facturas, historial, preferencias y progreso de Academy. |
+| Dashboard LRS | Fuente de tarifas y roster técnico; conexión de lectura y fallback a la última copia válida. |
+| Google / aplicaciones externas | Servicios independientes de asignación, Chat, correo y documentación. No hay integración de escritura automática de los datos del Hub en esas plataformas. |
+| Clima | Ubicación aproximada autorizada por el usuario o selección manual de ciudad, datos meteorológicos disponibles en el servicio consultado. |
+| PWA / service worker | Cache de la aplicación y recursos base para volver a abrir tras una carga exitosa. El estado de conexión refleja los servicios disponibles; las tarifas, clima y servicios externos requieren conexión. |
+
+Las preferencias y registros son independientes en cada navegador, dispositivo y perfil. Un dispositivo puede tener su propio historial; el Hub no lo sincroniza automáticamente con otro. Desde Ajustes se puede exportar un respaldo JSON e importarlo para restaurar los datos contemplados. Los puntos de restauración se generan al usar la aplicación después del intervalo configurado, no mientras está cerrada.
+
+## 6. Arquitectura e identidad de diseño
+
+- **Static frontend** sin backend propio para datos personales.
+- **Hash navigation** para Home, Academy, operaciones y organización; permite acceder a rutas internas y usar navegación del navegador.
+- **Responsive split view** y versión móvil con sidebar acordeón; categorías activas, controles fijos y ancho adaptativo.
+- **Design tokens** para tipografía, espaciado, color, radios, densidad y estados.
+- **Assets embebidos** para fondos LRS, logos, ilustraciones y equipos; manual PDF integrado y descarga mediante Blob.
+- **Accesibilidad:** respeto de zoom, contraste, tema/sistema, movimiento reducido, controles táctiles y estados visibles.
+
+El sistema visual mantiene la identidad de Loss Reckon Services, con una estética operativa compacta inspirada en interfaces Apple, en lugar de un diseño de landing page. Las convenciones se documentan en [DESIGN.md](./DESIGN.md).
+
+## 7. Evolución funcional
+
+| Generación | Enfoque |
+| :--- | :--- |
+| Guía técnica | Tutorial ilustrado de documentación, Xactimate y correo. |
+| Hub interactivo | Generadores, idiomas, tema, navegación y PWA. |
+| Operaciones | Tabulador, calculadora, facturas, calendario y respaldos. |
+| Centro de campo | Inicio con accesos rápidos, clima, perfil y herramientas oficiales. |
+| Academy / Field Operations & Training | Formación en 13 capítulos, responsabilidades, Google Chat, documentación, equipos, evaluación, glosario y manual descargable. |
+| Workspace compacto | Diseño adaptativo desktop/tablet/móvil, sidebar modular, fondos LRS integrados y densidad visual coherente. |
 
 ---
 
