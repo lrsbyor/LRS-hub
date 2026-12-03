@@ -162,3 +162,7 @@ Jerarquía de pantallas con títulos compactos, introducciones desplegables y ac
 ### V29 · Búsqueda y guía local Mandy
 
 Búsqueda global instantánea y conversación de consulta sin IA ni llamadas a servidores. Indexa automáticamente el contenido instructivo de cada versión del Hub en español e inglés, con coincidencias de palabras, prefijos y sinónimos. Devuelve extractos de las fuentes publicadas y enlaza a la sección correspondiente. No indexa datos personales, facturas, mensajes ni formularios del usuario. Las consultas son temporales y se procesan en el navegador. Acceso desde Inicio, barra superior y Ctrl/⌘ + K.
+
+### V30 · Mandy
+
+Acceso flotante con avatar ejecutivo y presentación institucional bilingüe. Mandy orienta sobre el Hub y su contenido; las consultas avanzadas, externas o sobre casos particulares se dirigen al canal oficial del Departamento Técnico.
