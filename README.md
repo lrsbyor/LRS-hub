@@ -26,7 +26,7 @@ El Hub sigue un enfoque **local-first**: el perfil, los registros personales, bo
 
 | Área | Experiencia |
 | :--- | :--- |
-| Inicio | Dashboard con saludo, fecha y hora, clima local, estado de conexión a tarifas y 12 accesos directos. |
+| Inicio | Dashboard con saludo, fecha y hora, clima local, estado de conexión a tarifas y 12 accesos directos ordenados por flujo operativo: Academy, Google Calendar, Google Chat, Xactimate, Insta360, Matterport, Jotform, Correo, Pagos, Factura, Mi Calendario y Ajustes. |
 | Desktop / tablet | Vista dividida inspirada en aplicaciones nativas: barra superior, sidebar por módulos, panel de contenido adaptativo y cuadrículas que aprovechan el ancho. |
 | Móvil | Navegación inferior compacta, menú deslizante con desplazamiento táctil, controles accesibles y respeto de áreas seguras. |
 | Sidebar | Categorías organizadas por módulo; una categoría a la vez se despliega y el módulo activo se destaca. Idioma, tema e instalación permanecen visibles en el footer. |
