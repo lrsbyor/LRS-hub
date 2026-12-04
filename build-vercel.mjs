@@ -24,8 +24,9 @@ replaceOne("window.LRSRoster=Object.freeze({get,refresh});","window.LRSRoster=Ob
 h=h.replace('<head>','<head><script src="tech-access-config.js"></script><script src="tech-access.js"></script>');
 // The old GViz URLs are not used by the migrated app. Remove its source identifier in published output.
 h=h.replaceAll('16aiCqkrqUmyrggcj20r67H6B-qmYofrPHk0auFbOe70','PRIVATE_SOURCE_DISABLED');
+h=h.replace('<link rel="apple-touch-icon" href="./icon-192.png">','<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png"><meta property="og:type" content="website"><meta property="og:title" content="LRS Tech Hub"><meta property="og:description" content="Technical academy, field tools and reports."><meta property="og:image" content="https://lrs-tech.vercel.app/og-tech-hub.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://lrs-tech.vercel.app/"><meta name="twitter:card" content="summary_large_image">');
 await writeFile(out+'/index.html',h);
 await writeFile(out+'/tech-access-config.js','window.LRSTechConfig='+JSON.stringify({origin,url:enabled?url:'',key:enabled?key:'',enabled})+';');
-for(const f of ['tech-access.js','icon-192.png','icon-512.png','manifest.webmanifest'])await copyFile(f,out+'/'+f);
-const sw=await readFile('sw.js','utf8');await writeFile(out+'/sw.js',sw.replace('v31-mandy-mobile-20261203','v32-workspace-auth-20261204').replace("'./icon-512.png']","'./icon-512.png','./tech-access.js','./tech-access-config.js']"));
+for(const f of ['tech-access.js','icon-192.png','icon-512.png','favicon-32.png','apple-touch-icon.png','og-tech-hub.png','manifest.webmanifest'])await copyFile(f,out+'/'+f);
+const sw=await readFile('sw.js','utf8');await writeFile(out+'/sw.js',sw.replace('v31-mandy-mobile-20261203','v33-app-identity-20261204').replace("'./icon-512.png']","'./icon-512.png','./tech-access.js','./tech-access-config.js']"));
 console.log('Tech Hub build: '+(enabled?'authorized catalog configured':'offline fallback; access configuration pending'));
