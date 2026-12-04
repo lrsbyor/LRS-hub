@@ -26,5 +26,6 @@ h=h.replace('<head>','<head><script src="tech-access-config.js"></script><script
 h=h.replaceAll('16aiCqkrqUmyrggcj20r67H6B-qmYofrPHk0auFbOe70','PRIVATE_SOURCE_DISABLED');
 await writeFile(out+'/index.html',h);
 await writeFile(out+'/tech-access-config.js','window.LRSTechConfig='+JSON.stringify({origin,url:enabled?url:'',key:enabled?key:'',enabled})+';');
-for(const f of ['tech-access.js','icon-192.png','icon-512.png','manifest.webmanifest','sw.js'])await copyFile(f,out+'/'+f);
+for(const f of ['tech-access.js','icon-192.png','icon-512.png','manifest.webmanifest'])await copyFile(f,out+'/'+f);
+const sw=await readFile('sw.js','utf8');await writeFile(out+'/sw.js',sw.replace('v31-mandy-mobile-20261203','v32-workspace-auth-20261204').replace("'./icon-512.png']","'./icon-512.png','./tech-access.js','./tech-access-config.js']"));
 console.log('Tech Hub build: '+(enabled?'authorized catalog configured':'offline fallback; access configuration pending'));
