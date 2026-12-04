@@ -1,0 +1,16 @@
+{
+  "framework": null,
+  "buildCommand": "node build-vercel.mjs",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/tech-access-config.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ]
+}
