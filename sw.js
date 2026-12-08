@@ -1,7 +1,7 @@
 'use strict';
 const scope = new URL(self.registration.scope);
 const prefix = 'lrs-guia:' + scope.pathname + ':';
-const CACHE = prefix + 'v35-ios-mail-text-20261208';
+const CACHE = prefix + 'v36-ios-email-https-20261208';
 const required = ['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(x=>new URL(x,scope).href);
 const entry = required[0];
 self.addEventListener('install',event=>{
@@ -15,7 +15,7 @@ self.addEventListener('fetch',event=>{
  if(req.method!=='GET'||url.origin!==scope.origin||!url.pathname.startsWith(scope.pathname))return;
  if(req.mode==='navigate'){
    const offline = url.pathname===scope.pathname||url.pathname===new URL(entry).pathname;
-   if(offline)event.respondWith(fetch(req).then(async r=>{
+   if(offline)event.respondWith(fetch(new Request(req,{cache:"no-store"})).then(async r=>{
      if(!r.ok){const saved=await caches.match(entry,{cacheName:CACHE});return saved||r;}
      const c=await caches.open(CACHE);await c.put(entry,r.clone());return r;
    }).catch(async()=>(await caches.match(entry,{cacheName:CACHE}))||Response.error()));
