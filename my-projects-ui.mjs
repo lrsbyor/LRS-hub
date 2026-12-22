@@ -22,7 +22,7 @@ function paint(x){
  for(const p of x.projects){
   const li=el('li'),head=el('header');
   head.append(el('h3',ACTIONS[p.action]),el('strong',statusLabel(p.status)));
-  li.append(head,el('p',p.client+' · '+p.caseName),el('p',p.address),el('small',day.format(new Date(p.day+'T00:00:00Z'))+' · '+p.zone+' · '+p.slots.join(', ')));
+  li.append(head,el('p',p.client+' · '+p.caseName),el('p',p.address),el('small',day.format(new Date(p.day+'T00:00:00Z'))+' · '+p.zone+' · '+(p.slots.length===2&&p.slots.includes('TP')&&p.slots.includes('TA1')?'Principal y ayudante':p.slots.map(s=>({TP:'Principal',TA1:'Ayudante',TA2:'Ayudante 2'})[s]).join(', '))));
   list.append(li);
  }
  view.hidden=n===0;

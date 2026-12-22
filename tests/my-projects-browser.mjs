@@ -6,7 +6,7 @@ const files={};for(const f of ['my-projects.html','my-projects-model.mjs','my-pr
 const origin='https://lrs-tech.vercel.app';
 files['/tech-access-config.js']=`window.LRSTechConfig={enabled:true,origin:'${origin}',url:'https://fixture.invalid',key:'fixture-not-a-key'};`;
 const id=n=>'55000000-0000-4000-8000-'+String(n).padStart(12,'0'),me=id(91),other=id(92);
-const record={activityId:id(1),caseId:id(2),action:'TARP_DETACH',status:'PENDING',day:'2026-12-22',caseName:'Roof',client:'Fixture customer',address:'1 Fixture Road',zone:'Roof',slots:['TP']};
+const record={activityId:id(1),caseId:id(2),action:'TARP_DETACH',status:'PENDING',day:'2026-12-22',caseName:'Roof',client:'Fixture customer',address:'1 Fixture Road',zone:'Roof',slots:['TP','TA1']};
 const response={state:'READY',readAt:new Date().toISOString(),more:false,projects:[record,{...record,activityId:id(3),action:'TARP_RESET',slots:['TA1']}]};
 files['/npm/@supabase/supabase-js@2.118.0']=`window.supabase={createClient(){const watchers=[];return {
  auth:{getSession:async()=>({data:{session:{}}}),getUser:async()=>window.fake('user'),onAuthStateChange(f){watchers.push(f);window.authChange=(id)=>watchers.forEach(fn=>fn('SIGNED_IN',{user:{id}}));return {data:{subscription:{unsubscribe(){}}}};}},
@@ -33,6 +33,16 @@ try{
   await p.getByText('Retirar lona',{exact:true}).waitFor();
   assert.equal(await p.locator('#my-cards li').count(),2);
   await p.getByText('Reinstalar lona',{exact:true}).waitFor();
+  const cards=p.locator('#my-cards li');
+  const dual=cards.filter({hasText:'Retirar lona'});
+  const assistantOnly=cards.filter({hasText:'Reinstalar lona'});
+  assert.equal(await dual.count(),1);
+  assert.equal(await assistantOnly.count(),1);
+  assert.equal(await cards.filter({hasText:'1 Fixture Road'}).count(),2);
+  assert.match(await dual.innerText(),/Principal y ayudante/);
+  assert.doesNotMatch(await assistantOnly.innerText(),/Principal/);
+  assert.match(await assistantOnly.innerText(),/Ayudante/);
+  assert.doesNotMatch(await dual.innerText(),/\bTP\b|\bTA1\b|\$|\bpago\b/i);
   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   assert.equal(await p.evaluate(()=>window.LRSTechAccess.isAuthorized()),true);
   stale=true;await p.getByRole('button',{name:'Actualizar'}).click();await p.getByText('La fuente de proyectos no tiene una lectura reciente comprobada.',{exact:false}).waitFor();
