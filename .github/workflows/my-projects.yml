@@ -1,0 +1,27 @@
+name: Validate My Projects technician access (isolated)
+on:
+  pull_request:
+    paths:
+      - 'my-projects*'
+      - 'tech-access.js'
+      - 'build-vercel.mjs'
+      - 'vercel.json'
+      - 'tests/my-projects*'
+      - '.github/workflows/my-projects.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node build-vercel.mjs
+      - run: node --test tests/my-projects-model.test.mjs
+      - name: Verify responsive assigned scope and session change while polling
+        run: |
+          npm install --no-package-lock --no-save --ignore-scripts playwright-core@1.58.2
+          node tests/my-projects-browser.mjs
