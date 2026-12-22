@@ -16,7 +16,7 @@ const browser=await chromium.launch({executablePath:process.env.CHROMIUM_BIN||'/
 try{
  for(const width of [390,1440]){
   let meUser=me,rate=true,projects=true,stale=false,delay=null,reads=0;
-  const p=await browser.newPage({viewport:{width,height:840}});
+  const p=await browser.newPage({viewport:{width,height:840}});p.setDefaultTimeout(4000);
   await p.route('**/*',r=>{const path=new URL(r.request().url()).pathname;return r.fulfill({contentType:path.endsWith('.css')?'text/css':path.endsWith('.html')?'text/html':'text/javascript',body:files[path]??''})});
   await p.exposeFunction('fake',async(name,args)=>{
    if(name==='user')return {data:{user:{id:meUser,email_confirmed_at:'2026-12-22'}}};
@@ -43,6 +43,16 @@ try{
   for(let i=0;i<50&&reads===before;i++)await new Promise(r=>setTimeout(r,10));
   assert.equal(reads,before+1);
   meUser=other;await p.evaluate(x=>window.authChange(x),other);resolve();
+  await p.getByText('La sesión cambió.',{exact:false}).waitFor();
+  assert.equal(await p.locator('#my-cards li').count(),0);
+  // Silent cookie/principal change without a Supabase auth event while the
+  // database response for the former account is still pending.
+  meUser=me;await p.goto(url);await p.getByText('Retirar lona',{exact:true}).waitFor();
+  let releaseSilent;delay=new Promise(r=>{releaseSilent=r});const count=reads;
+  await p.getByRole('button',{name:'Actualizar'}).click();
+  for(let i=0;i<50&&reads===count;i++)await new Promise(r=>setTimeout(r,10));
+  assert.equal(reads,count+1);
+  meUser=other;releaseSilent();
   await p.getByText('La sesión cambió.',{exact:false}).waitFor();
   assert.equal(await p.locator('#my-cards li').count(),0);
   projects=false;const last=reads;await p.goto(url);await p.getByText('Tu cuenta aún no está autorizada',{exact:false}).waitFor();
